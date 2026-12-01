@@ -1,15 +1,15 @@
 {
-  "version": "1.14.0",
+  "version": "1.14.1",
   "fecha": "2026-12-01",
   "notas": [
-    "Nuevo diseño: iconos nuevos, letra más clara y avisos agrupados en «Tienes pendiente»",
-    "Las cifras del inicio te dicen si vendes más o menos que la semana o el mes pasado",
-    "Gráfico del mes comparado con el mes anterior",
-    "Pantallas vacías más claras, animaciones suaves y modo oscuro mejorado"
+    "«Qué funciona»: la gráfica de días ahora se puede ver por día de la semana o por día del mes",
+    "Te dice tus mejores días del periodo (por ejemplo, el 14, el 21 y el 7)",
+    "Encima de la gráfica sale el periodo y cuántas ventas cuenta",
+    "Con Día o Semana usa tus últimos 3 meses, y avisa si aún hay pocas ventas"
   ],
   "importante": false,
-  "url": "https://raw.githubusercontent.com/TatsumiHispano/BeautyDesk-descargas/main/BeautyDesk-1.14.0.exe",
-  "sha256": "8adc48c576d49909931a7ed758617a63159b8734f3057099bc5a9637bdcfeb92",
-  "tamano": 83826166,
-  "firma": "b9vEmNfpVJRhLefzn2NIMa6mHG5JGuVdBanDXzdTaxDXprLhf5EVorZzdoNzOtj/3wDPwX307PlHB7IeLUaEAg=="
+  "url": "https://raw.githubusercontent.com/TatsumiHispano/BeautyDesk-descargas/main/BeautyDesk-1.14.1.exe",
+  "sha256": "c56f103a7cb3c7573e335ace47f1d80f8a2fd2e556b042c842ad73c1a433b291",
+  "tamano": 83858030,
+  "firma": "sfkd96FIIQOOHyIaR/L4AJONrY2K3K/jt+5iq3mpCCesRh6teR6qqSR5CEveKxIgdVNDr0vV6fd2E8AUxSYrBw=="
 }
