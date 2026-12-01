@@ -1,13 +1,14 @@
 # Beauty Desk — descargas
 
-Última versión: **1.13.0** (2026-12-01)
+Última versión: **1.14.0** (2026-12-01)
 
-👉 [Descargar el instalador](https://github.com/TatsumiHispano/BeautyDesk-descargas/raw/main/BeautyDesk-1.13.0.exe)
+👉 [Descargar el instalador](https://github.com/TatsumiHispano/BeautyDesk-descargas/raw/main/BeautyDesk-1.14.0.exe)
 
 ## Novedades
 
-- Lotes y packs de regalo: junta varios productos con su precio y se descuentan solos del stock
-- Nueva pantalla «Qué funciona»: tus mejores productos, canales y días
-- Avisos de actualización: las versiones nuevas se instalan con un clic
+- Nuevo diseño: iconos nuevos, letra más clara y avisos agrupados en «Tienes pendiente»
+- Las cifras del inicio te dicen si vendes más o menos que la semana o el mes pasado
+- Gráfico del mes comparado con el mes anterior
+- Pantallas vacías más claras, animaciones suaves y modo oscuro mejorado
 
 Las apps ya instaladas se actualizan solas: avisan al abrirse y se instalan con un clic.

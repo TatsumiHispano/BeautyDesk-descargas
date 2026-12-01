@@ -1,14 +1,15 @@
 {
-  "version": "1.13.0",
+  "version": "1.14.0",
   "fecha": "2026-12-01",
   "notas": [
-    "Lotes y packs de regalo: junta varios productos con su precio y se descuentan solos del stock",
-    "Nueva pantalla «Qué funciona»: tus mejores productos, canales y días",
-    "Avisos de actualización: las versiones nuevas se instalan con un clic"
+    "Nuevo diseño: iconos nuevos, letra más clara y avisos agrupados en «Tienes pendiente»",
+    "Las cifras del inicio te dicen si vendes más o menos que la semana o el mes pasado",
+    "Gráfico del mes comparado con el mes anterior",
+    "Pantallas vacías más claras, animaciones suaves y modo oscuro mejorado"
   ],
   "importante": false,
-  "url": "https://raw.githubusercontent.com/TatsumiHispano/BeautyDesk-descargas/main/BeautyDesk-1.13.0.exe",
-  "sha256": "33a21fdcc3ceafcb8487dd6c653e11cc067e4d77502e98f5ba653d50ead8a7d1",
-  "tamano": 83716739,
-  "firma": "no1O+x4itEVVBqe2M0RE12Q1x4dsRQpB8PFdlnPJutnQ17HpQw4NDolNRSh3X3p+WeBYXOUqxoeKtf2rurwrDA=="
+  "url": "https://raw.githubusercontent.com/TatsumiHispano/BeautyDesk-descargas/main/BeautyDesk-1.14.0.exe",
+  "sha256": "8adc48c576d49909931a7ed758617a63159b8734f3057099bc5a9637bdcfeb92",
+  "tamano": 83826166,
+  "firma": "b9vEmNfpVJRhLefzn2NIMa6mHG5JGuVdBanDXzdTaxDXprLhf5EVorZzdoNzOtj/3wDPwX307PlHB7IeLUaEAg=="
 }
