@@ -1,15 +1,13 @@
 {
-  "version": "1.14.1",
+  "version": "1.14.2",
   "fecha": "2026-12-01",
   "notas": [
-    "«Qué funciona»: la gráfica de días ahora se puede ver por día de la semana o por día del mes",
-    "Te dice tus mejores días del periodo (por ejemplo, el 14, el 21 y el 7)",
-    "Encima de la gráfica sale el periodo y cuántas ventas cuenta",
-    "Con Día o Semana usa tus últimos 3 meses, y avisa si aún hay pocas ventas"
+    "Los canales por defecto ahora son Facebook, TikTok, Instagram y En mano",
+    "Los textos para anuncios ya no hablan de Wallapop ni Vinted"
   ],
   "importante": false,
-  "url": "https://raw.githubusercontent.com/TatsumiHispano/BeautyDesk-descargas/main/BeautyDesk-1.14.1.exe",
-  "sha256": "c56f103a7cb3c7573e335ace47f1d80f8a2fd2e556b042c842ad73c1a433b291",
-  "tamano": 83858030,
-  "firma": "sfkd96FIIQOOHyIaR/L4AJONrY2K3K/jt+5iq3mpCCesRh6teR6qqSR5CEveKxIgdVNDr0vV6fd2E8AUxSYrBw=="
+  "url": "https://raw.githubusercontent.com/TatsumiHispano/BeautyDesk-descargas/main/BeautyDesk-1.14.2.exe",
+  "sha256": "799a647b786f60018a3da3c2afcb37eada6b1618782bc074d1e35919e8ed86bb",
+  "tamano": 83816050,
+  "firma": "NVC2hGiUIxowzu8KDfpWVoNk+W67c966OrqnzByKUo/mpx1p4Dm0OH3Ve7yFrOkotJb2SHyc7gblGqb324ZMCg=="
 }
