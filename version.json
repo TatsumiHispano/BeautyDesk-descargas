@@ -1,13 +1,14 @@
 {
-  "version": "1.14.2",
+  "version": "1.15.0",
   "fecha": "2026-12-01",
   "notas": [
-    "Los canales por defecto ahora son Facebook, TikTok, Instagram y En mano",
-    "Los textos para anuncios ya no hablan de Wallapop ni Vinted"
+    "Licencias: en Ajustes → Licencia tienes tu código de equipo para pedir tu licencia",
+    "14 días para activarla; tus datos nunca se bloquean, siempre puedes verlos y exportarlos",
+    "Las notas de clientas y ventas ahora se agrandan solas al escribir"
   ],
   "importante": false,
-  "url": "https://raw.githubusercontent.com/TatsumiHispano/BeautyDesk-descargas/main/BeautyDesk-1.14.2.exe",
-  "sha256": "799a647b786f60018a3da3c2afcb37eada6b1618782bc074d1e35919e8ed86bb",
-  "tamano": 83816050,
-  "firma": "NVC2hGiUIxowzu8KDfpWVoNk+W67c966OrqnzByKUo/mpx1p4Dm0OH3Ve7yFrOkotJb2SHyc7gblGqb324ZMCg=="
+  "url": "https://raw.githubusercontent.com/TatsumiHispano/BeautyDesk-descargas/main/BeautyDesk-1.15.0.exe",
+  "sha256": "87ebf0860a51c3823f5358ff7271b09b527c2afb34dcdd97716c0a1d74ce3d80",
+  "tamano": 83842298,
+  "firma": "FiyaUucbWIjm48et9ELH1xlbrdd/ZBtY4RZ/0x8Y6v4Ag7fL5M/2ljVi88QM8myYkcSdXr4DSFlwzOyBrc1UCQ=="
 }
