@@ -1,13 +1,14 @@
 # Beauty Desk — descargas
 
-Última versión: **1.15.0** (2026-12-01)
+Última versión: **1.15.1** (2026-12-02)
 
-👉 [Descargar el instalador](https://github.com/TatsumiHispano/BeautyDesk-descargas/raw/main/BeautyDesk-1.15.0.exe)
+👉 **Windows:** [Descargar el instalador](https://github.com/TatsumiHispano/BeautyDesk-descargas/raw/main/BeautyDesk-1.15.1.exe)
+
+👉 **Chromebook (Intel):** [Descargar para Chromebook](https://github.com/TatsumiHispano/BeautyDesk-descargas/raw/main/BeautyDesk-1.15.1-amd64.deb)
 
 ## Novedades
 
-- Licencias: en Ajustes → Licencia tienes tu código de equipo para pedir tu licencia
-- 14 días para activarla; tus datos nunca se bloquean, siempre puedes verlos y exportarlos
-- Las notas de clientas y ventas ahora se agrandan solas al escribir
+- Beauty Desk ya funciona también en Chromebook (Intel)
+- Pequeñas mejoras al instalar actualizaciones
 
 Las apps ya instaladas se actualizan solas: avisan al abrirse y se instalan con un clic.

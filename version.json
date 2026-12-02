@@ -1,14 +1,20 @@
 {
-  "version": "1.15.0",
-  "fecha": "2026-12-01",
+  "version": "1.15.1",
+  "fecha": "2026-12-02",
   "notas": [
-    "Licencias: en Ajustes → Licencia tienes tu código de equipo para pedir tu licencia",
-    "14 días para activarla; tus datos nunca se bloquean, siempre puedes verlos y exportarlos",
-    "Las notas de clientas y ventas ahora se agrandan solas al escribir"
+    "Beauty Desk ya funciona también en Chromebook (Intel)",
+    "Pequeñas mejoras al instalar actualizaciones"
   ],
   "importante": false,
-  "url": "https://raw.githubusercontent.com/TatsumiHispano/BeautyDesk-descargas/main/BeautyDesk-1.15.0.exe",
-  "sha256": "87ebf0860a51c3823f5358ff7271b09b527c2afb34dcdd97716c0a1d74ce3d80",
-  "tamano": 83842298,
-  "firma": "FiyaUucbWIjm48et9ELH1xlbrdd/ZBtY4RZ/0x8Y6v4Ag7fL5M/2ljVi88QM8myYkcSdXr4DSFlwzOyBrc1UCQ=="
+  "url": "https://raw.githubusercontent.com/TatsumiHispano/BeautyDesk-descargas/main/BeautyDesk-1.15.1.exe",
+  "sha256": "6e755e82fc186255fdafeba6393217682e2306f8756e2b2dbc9b65d70bc3024d",
+  "tamano": 83841185,
+  "linux": {
+    "x64": {
+      "url": "https://raw.githubusercontent.com/TatsumiHispano/BeautyDesk-descargas/main/BeautyDesk-1.15.1-amd64.deb",
+      "sha256": "d9d2201d6f0042b45a2267eb6b4911a3d05b7ce5e3c63ff8c1623747e5d66ebc",
+      "tamano": 75403214
+    }
+  },
+  "firma": "rU1OIxNHq+q81nFunz+aiT7ctT/VOCcCeUG9A0i9Iyta6xyZ6lN1USbuA+rx1gVlCT85ig7s0J/FY88uoFetDg=="
 }
